@@ -1,16 +1,29 @@
-# React + Vite
+# SehatSaathi AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**SehatSaathi AI** is an intelligent healthcare triage platform developed for the **Hack2Innov8** hackathon. It streamlines the journey from symptom discovery to professional medical consultation using AI-driven analysis and localized resource mapping.
 
-Currently, two official plugins are available:
+##  Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **AI Symptom Triage:** Uses Google Gemini to analyze symptoms and provide immediate healthcare guidance.
+* **Doctor Recommendations:** Matches users with specialists based on their triage report.
+* **Healthcare Mapping:** Integrated Google Maps for locating nearby medical facilities and clinics.
+* **Financial Aid Pathways:** Connects users to NGOs and government healthcare schemes for financial assistance.
+* **Speech to Text** Uses Cloud Speech-to-Text API to transcribe voice to text.
+* **Text to Speech** Uses Cloud Text-to-Speech API to read the response aloud
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Frontend:** React.js, Tailwind CSS, Vite
+* **Backend:** Node.js, Express.js
+* **Database:** Firebase
+* **AI/APIs:** Google Gemini API, Google Maps Platform, Cloud Speech-to-Text API, Cloud Text-to-Speech
 
-## Expanding the ESLint configuration
+## 📦 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to set up the project locally:
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/Sara066/Hack2Innov8.git](https://github.com/Sara066/Hack2Innov8.git)
+cd Hack2Innov8
+
